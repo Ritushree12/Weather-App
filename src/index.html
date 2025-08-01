@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="./output.css" rel="stylesheet" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <title>Weather</title>
+  </head>
+  <body
+    class="bg-gradient-to-r from-indigo-400 to-cyan-400 h-screen font-[Fredoka]"
+  >
+    <div class="flex justify-center items-center w-full h-full">
+      <div
+        class="bg-white rounded-xl flex flex-col justify-center items-center mb-5 w-[60%] h-[80%]"
+      >
+        <div class="flex items-center justify-center gap-x-3">
+          <span class="text-5xl text-blue-600 text-shadow-gray-500 mb-5"
+            >Weather App</span><img class="h-10 w-10" src="../sun.gif" alt="Weather"
+          />
+        </div>
+        <input
+          type="text"
+          id="city"
+          class="border-2 border-green-600 p-1 mb-5 w-[201px]"
+          placeholder="Enter the name of the city"
+        /><br />
+        <button
+          onclick="fetchWeather()"
+          class="bg-blue-600 text-white p-1 mb-5 rounded-lg"
+        >
+          Get Weather
+        </button>
+        <div id="result"></div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
