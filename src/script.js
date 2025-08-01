@@ -31,3 +31,8 @@ function fetchWeather() {
 `;
     });
 }
+document.getElementById("city").addEventListener("keydown", function (event) {
+  if (event.key === "Enter") {
+    fetchWeather();
+  }
+});
